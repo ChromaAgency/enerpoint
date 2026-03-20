@@ -1,4 +1,4 @@
-from typing import TypedDict, Dict, Union
+from typing import TypedDict, Dict, Union, List
 
 
 class SaleOrderLineRelatedRecords(TypedDict):
@@ -8,28 +8,19 @@ class SaleOrderLineRelatedRecords(TypedDict):
 
 
 class SaleOrderLineApi(TypedDict):
-    companyId: int
-    companyName: str
-    partnerId: int
-    partnerName: str
-    commercialPartnerId: int
-    commercialPartnerName: str
-    categoryId: int
-    categoryName: str
-    productId: int
-    productName: str
-    orderId: int
-    orderName: str
+    company: List[Union[int, bool, str]]
+    partner: List[Union[int, bool, str]]
+    commercialPartner: List[Union[int, bool, str]]
+    category: List[Union[int, bool, str]]
+    product: List[Union[int, bool, str]]
+    order: List[Union[int, bool, str]]
     state: str
     priceUnit: float
     productUomQty: float
     taxExclude: float
     taxInclude: float
     dateOrder: str
-    userId: Union[int, str]
-    userName: str
-    warehouseId: Union[int, str]
-    warehouseName: str
-    currencyId: int
-    currencyName: str
+    user: Union[List[Union[int, bool, str]], str]
+    warehouse: List[Union[int, bool, str]]
+    currency: List[Union[int, bool, str]]
     currencyRate: float

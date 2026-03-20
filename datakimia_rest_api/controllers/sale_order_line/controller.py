@@ -49,7 +49,7 @@ class SaleOrder(Controller):
         related_records: SaleOrderLineRelatedRecords = {
             "order":   {r["id"]: r for r in lines.order_id.read(
                             ['date_order', 'partner_id', 'user_id',
-                             'warehouse_id', 'usd_exchange_rate'])},
+                             'warehouse_id', 'currency_rate'])},
             "partner": {r["id"]: r for r in lines.order_id.partner_id.read(
                             ['commercial_partner_id'])},
             "product": {r["id"]: r for r in lines.product_id.read(
