@@ -1,0 +1,156 @@
+docker-compose.test.yml
+docker-compose.yml
+DockerFile
+odoo-local.conf
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+odoo.conf
+# Distribution / packaging
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+#  before PyInstaller builds the exe, so as to inject date/other infos into it.
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Translations
+*.mo
+*.pot
+
+# Django stuff:
+*.log
+local_settings.py
+
+# Flask stuff:
+instance/
+.webassets-cache
+
+# Scrapy stuff:
+.scrapy
+
+# Sphinx documentation
+docs/_build/
+
+# PyBuilder
+target/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# celery beat schedule file
+celerybeat-schedule
+
+# SageMath parsed files
+*.sage.py
+
+# dotenv
+.env
+
+# virtualenv
+.venv
+venv/
+ENV/
+
+# Spyder project settings
+.spyderproject
+.spyproject
+
+# Rope project settings
+.ropeproject
+
+# mkdocs documentation
+/site
+
+# mypy
+.mypy_cache/
+
+# Emacs Backup Files
+*~
+.DS_Store
+
+# Code Editors
+.idea
+.vscode
+alt_developer_helper/__init__.py
+alt_developer_helper/__manifest__.py
+alt_developer_helper/.gitignore
+alt_developer_helper/README.md
+alt_developer_helper/models/__init__.py
+alt_developer_helper/models/external_id_computer.py
+alt_developer_helper/models/ir_filters.py
+alt_developer_helper/models/ir_model_access.py
+alt_developer_helper/models/ir_model.py
+alt_developer_helper/models/ir_rule.py
+alt_developer_helper/models/ir_sequence.py
+alt_developer_helper/models/ir_ui_menu.py
+alt_developer_helper/models/report_paperformat.py
+alt_developer_helper/models/res_groups.py
+alt_developer_helper/static/description/banner.png
+alt_developer_helper/static/description/icon.png
+alt_developer_helper/static/description/index.html
+alt_developer_helper/static/description/images/apps.png
+alt_developer_helper/static/description/images/linkedin.png
+alt_developer_helper/static/description/images/mail.png
+alt_developer_helper/static/description/screenshots/Screenshot-01.png
+alt_developer_helper/static/description/screenshots/Screenshot-02.png
+alt_developer_helper/views/ir_actions_report.xml
+alt_developer_helper/views/ir_actions_server.xml
+alt_developer_helper/views/ir_filters.xml
+alt_developer_helper/views/ir_model_access.xml
+alt_developer_helper/views/ir_model_fields.xml
+alt_developer_helper/views/ir_model.xml
+alt_developer_helper/views/ir_rule.xml
+alt_developer_helper/views/ir_sequence.xml
+alt_developer_helper/views/ir_ui_menu.xml
+alt_developer_helper/views/report_paperformat.xml
+alt_developer_helper/views/res_groups.xml
+developer_menu/__init__.py
+developer_menu/__manifest__.py
+developer_menu/README.rst
+developer_menu/i18n/it.po
+developer_menu/readme/CONTRIBUTORS.rst
+developer_menu/readme/DESCRIPTION.rst
+developer_menu/readme/USAGE.rst
+developer_menu/static/description/icon.png
+developer_menu/static/description/index.html
+developer_menu/static/description/menu.png
+developer_menu/views/menu_view.xml
